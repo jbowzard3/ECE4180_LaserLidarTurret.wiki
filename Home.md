@@ -100,6 +100,8 @@ Responsible for Bluetooth connection and app data transfer.
 
 ![](https://i.imgur.com/uF5kSUL.jpg)
 
+![](https://i.imgur.com/luwkQrs.png)
+
 
 # Schematic
 
