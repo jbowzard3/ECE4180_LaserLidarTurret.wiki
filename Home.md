@@ -13,6 +13,7 @@ ECE 4180 Fall 2023
   * [Code walkthrough](#code-walkthrough)
   * [Controls](#controls)
   * [Video](#Video)
+  * [Photo Gallery](#photo-gallery)
 
 # Description
 The Laser Lidar Turret is designed to act as a Bluetooth controllable motion detection system. By connecting to the Adafruit Bluetooth module mobile app, the end user can manipulate the horizontal and vertical sensor position to the desired field of view. The chassis is equipped with a high definition laser pointer indicating the current direction that the Lidar is pointed and hence where the motion will be detected as well as an RGB LED representing the current state of the robot. When the culprit is caught, an audio exclaiming "FREEZE!" plays and the systems resets.
@@ -52,7 +53,7 @@ Will be used to display desired graphic:
 
 ![](https://i.imgur.com/h6hSW1C.png)
 
-
+![](https://i.imgur.com/kKwHjHE.png)
 
 
 ### RGB LED
@@ -800,14 +801,12 @@ Click Controller->Control Pad and voila:
 
 The arrows control the direction the laser is pointed assuming you are looking the same direction that the laser is.
 
-# Video 
+# Videos
 
 Quick Demo: https://www.youtube.com/watch?v=Zwwxa-yJVOc&ab_channel=HyeonjaePark
 
-Longer Explanation:
+Extended Cut: https://www.youtube.com/watch?v=pCe3_N6heQo&ab_channel=JohnBowzard
 
-PowerPoint Summary: 
-
-
+# Photo Gallery
 
 ***
