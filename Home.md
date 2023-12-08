@@ -43,6 +43,23 @@ The overall block diagram for the Laser Lidar Turret; each hardware component is
 
 
 # Hardware Pinouts
+
+###uLCD
+
+Will be used to display desired graphic: 
+
+![](https://i.imgur.com/h6hSW1C.png)
+
+
+
+
+###RGB LED
+
+This will be used to represent the current state of the turret:
+
+![](https://os.mbed.com/media/uploads/4180_1/rgbled.jpg)
+
+
 # Libraries
   * [Mbed](http://mbed.org/users/mbed_official/code/mbed/builds/031413cf7a89)
   * [uLCD-144-G2](http://os.mbed.com/users/4180_1/code/4DGL-uLCD-SE/)
@@ -139,7 +156,7 @@ The hardware components, pinouts, and schematic have been visualized above, so y
 
 ### Step 4: Audio Thread
 
-When the Lidar sensor detects motion, the code should read a .wav file from the SD card and output the sound through the speaker. For this project we recorded a custom audio and downloaded it onto the SD card, but any open source file would work. **Make sure to down-sample your file to 8kHz or else it will not produce the sound you are looking for!**
+When the Lidar sensor detects motion, the code should read a .wav file from the SD card and output the sound through the speaker. For this project we recorded a custom audio and downloaded it onto the SD card, but any open source file would work. **Make sure to down-sample your file to 8kHz through Audacity or else it will not produce the sound you are looking for!**
 
     void audio_thread(void const *args)
     {
@@ -731,6 +748,8 @@ The arrows control the direction the laser is pointed assuming you are looking t
 Quick Demo: https://www.youtube.com/watch?v=Zwwxa-yJVOc&ab_channel=HyeonjaePark
 
 Longer Explanation:
+
+PowerPoint Summary: 
 
 
 
