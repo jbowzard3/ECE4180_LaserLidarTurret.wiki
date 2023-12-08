@@ -8,6 +8,7 @@ ECE 4180 Fall 2023
   * [Features](#features)
   * [Hardware Used](#hardware-used)
   * [Hardware Pinouts](#hardware-pinouts)
+  * [Schematic](#schematic)
   * [Libraries](#libraries)
   * [Code walkthrough](#code-walkthrough)
   * [Controls](#controls)
@@ -99,6 +100,8 @@ Responsible for Bluetooth connection and app data transfer.
 
 ![](https://i.imgur.com/uF5kSUL.jpg)
 
+
+# Schematic
 
 
 # Libraries
