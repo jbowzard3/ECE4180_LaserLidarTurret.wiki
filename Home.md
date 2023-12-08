@@ -66,6 +66,8 @@ This will be used to represent the current state of the turret:
 
 ![](https://i.imgur.com/HzXZGv4.png)
 
+One note here is to ensure you chain the correct resistors in series with each LED pin to prevent frying the bulb! They don't have to be exactly the same value as those mentioned above; 300 ohm resistors were used in our implementation.
+
 
 ### VL42L0X LIDAR TOF sensor
 
