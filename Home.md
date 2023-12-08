@@ -58,9 +58,9 @@ Will be used to display desired graphic:
 
 This will be used to represent the current state of the turret:
 
-![](https://os.mbed.com/media/uploads/4180_1/rgbled.jpg)
+![](https://i.imgur.com/PhyJt79.jpg)
 
-![](https://os.mbed.com/media/uploads/4180_1/rgbledschematic.png)
+![](https://i.imgur.com/AqRUDuY.png)
 
 
 ### VL53L0X LIDAR TOF sensor
@@ -74,9 +74,9 @@ Main component of the design. Mounted on the laser and towards front of chassis.
 
 Responsible for improving sound level to say "FREEZE":
 
-![](https://os.mbed.com/media/uploads/4180_1/pcbspeaker.jpg)
+![](https://i.imgur.com/IrHqjHC.jpg)
 
-![](https://os.mbed.com/media/uploads/4180_1/classdamp.jpg)
+![](https://i.imgur.com/1zj9TFn.jpg)
 
 
 ### RC Servo
