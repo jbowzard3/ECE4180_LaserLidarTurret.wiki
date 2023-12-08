@@ -35,7 +35,7 @@ The overall block diagram for the Laser Lidar Turret; each hardware component is
   * [Mbed LPC1768 x1](https://os.mbed.com/platforms/mbed-LPC1768/)
   * [uLCD-144-G2 128 by 128 Smart Color LCD x1](https://os.mbed.com/users/4180_1/notebook/ulcd-144-g2-128-by-128-color-lcd/)
   * [RGB LED x1](https://os.mbed.com/users/4180_1/notebook/rgb-leds/)
-  * [VL53L0X LIDAR TOF sensor x1](https://www.adafruit.com/product/3317)
+  * [VL42L0X LIDAR TOF sensor x1](https://www.adafruit.com/product/3317)
   * [Class D audio amplifier x1](https://os.mbed.com/users/4180_1/notebook/tpa2005d1-class-d-audio-amp/)
   * [Sparkfun 8 ohm .1W speaker x1](https://os.mbed.com/users/4180_1/notebook/using-a-speaker-for-audio-output/)
   * [Adafruit Bluetooth LE UART Friend x1](https://os.mbed.com/users/4180_1/notebook/adafruit-bluefruit-le-uart-friend---bluetooth-low-/)
@@ -63,12 +63,16 @@ This will be used to represent the current state of the turret:
 
 ![](https://i.imgur.com/AqRUDuY.png)
 
+![](https://i.imgur.com/HzXZGv4.png)
 
-### VL53L0X LIDAR TOF sensor
+
+### VL42L0X LIDAR TOF sensor
 
 Main component of the design. Mounted on the laser and towards front of chassis.
 
 ![](https://i.imgur.com/Xbr6lOD.jpg)
+
+![](https://i.imgur.com/bIVjaLj.png)
 
 
 ### Speaker & Class D Audio Amp
@@ -79,6 +83,8 @@ Responsible for improving sound level to say "FREEZE":
 
 ![](https://i.imgur.com/1zj9TFn.jpg)
 
+![](https://i.imgur.com/0thBrxY.png)
+
 
 ### RC Servo
 
@@ -86,12 +92,17 @@ Control left, right, up, and down movement!
 
 ![](https://os.mbed.com/media/uploads/4180_1/htservo.jpg)
 
+![](https://i.imgur.com/4RIRzzK.png)
+
+Servo 1 is currently controlling the horizontal movement and servo 2 the vertical. This can be changed by manipulating the pin parameter in th eobject declaration.
 
 ### SD Card Reader
 
 Processes .wav file from SD card.
 
 ![](https://os.mbed.com/media/uploads/simon/usd-breakout_i_ma.jpg)
+
+![](https://i.imgur.com/WjOUPNk.png)
 
 
 ### Adafruit Bluetooth Module
