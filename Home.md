@@ -40,11 +40,12 @@ The overall block diagram for the Laser Lidar Turret; each hardware component is
   * [Adafruit Bluetooth LE UART Friend x1](https://os.mbed.com/users/4180_1/notebook/adafruit-bluefruit-le-uart-friend---bluetooth-low-/)
   * [SD card file system x1](https://os.mbed.com/cookbook/SD-Card-File-System)
   * [RC Servo x2](https://os.mbed.com/users/4180_1/notebook/an-introduction-to-servos/)
+  * [Commercial Laser](https://www.amazon.com/Tactical-Flashlight-rechargeableUSB-Adjustable-Teaching/dp/B0B7D4K7HV/ref=sr_1_5?crid=2BMFAQFGVXDAY&keywords=laser&qid=1700187578&sprefix=laser%2Caps%2C110&sr=8-5)
 
 
 # Hardware Pinouts
 
-###uLCD
+### uLCD-144-G2: 
 
 Will be used to display desired graphic: 
 
@@ -53,11 +54,51 @@ Will be used to display desired graphic:
 
 
 
-###RGB LED
+### RGB LED
 
 This will be used to represent the current state of the turret:
 
 ![](https://os.mbed.com/media/uploads/4180_1/rgbled.jpg)
+
+![](https://os.mbed.com/media/uploads/4180_1/rgbledschematic.png)
+
+
+### VL53L0X LIDAR TOF sensor
+
+Main component of the design. Mounted on the laser and towards front of chassis.
+
+![](https://i.imgur.com/Xbr6lOD.jpg)
+
+
+### Speaker & Class D Audio Amp
+
+Responsible for improving sound level to say "FREEZE":
+
+![](https://os.mbed.com/media/uploads/4180_1/pcbspeaker.jpg)
+
+![](https://os.mbed.com/media/uploads/4180_1/classdamp.jpg)
+
+
+### RC Servo
+
+Control left, right, up, and down movement!
+
+![](https://os.mbed.com/media/uploads/4180_1/htservo.jpg)
+
+
+### SD Card Reader
+
+Processes .wav file from SD card.
+
+![](https://os.mbed.com/media/uploads/simon/usd-breakout_i_ma.jpg)
+
+
+### Adafruit Bluetooth Module
+
+Responsible for Bluetooth connection and app data transfer.
+
+![](https://i.imgur.com/uF5kSUL.jpg)
+
 
 
 # Libraries
@@ -235,7 +276,7 @@ Two servos controlled by the Bluetooth touchpad will manipulate the direction th
         }
     }
 
-###Step 6: Bluetooth Thread
+### Step 6: Bluetooth Thread
 
 One of the most involved threads, yet most rewarding when functional! Much like in lab 3, this thread reads the serial port for incoming button pressed data and acts accordingly. Once you are able to register which arrow is pressed, the state variables (button pressed, valid flag, RGB value) can be updated. It is easiest to use a switch-case clause to represent each button number. The Thread::wait(x) function can be manipulated to provide desired timing ranges.
 
@@ -413,7 +454,7 @@ Within main underneath the thread spawn and initial LCD drawing, the lidar senso
         }
     }
 
-### Step 9:
+### Step 9: Combine
 
 Now combine everything to yield a complete RTOS multi-threaded Lase Lidar Turret!
 
