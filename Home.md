@@ -98,7 +98,7 @@ Control left, right, up, and down movement!
 
 ![](https://i.imgur.com/4RIRzzK.png)
 
-Servo 1 is currently controlling the horizontal movement and servo 2 the vertical. This can be changed by manipulating the pin parameter in th eobject declaration.
+Servo 1 is currently controlling the horizontal movement and servo 2 the vertical. This can be changed by manipulating the pin parameter in the object declaration. We also used two 5V external power supplies because one didn't have enough current to run both.
 
 ### SD Card Reader
 
@@ -241,7 +241,7 @@ When the Lidar sensor detects motion, the code should read a .wav file from the 
 
 ### Step 5: Movement Threads
 
-Two servos controlled by the Bluetooth touchpad will manipulate the direction the Lidar sensor is pointed. Therefore, we will need four movement threads (one for each direction) that increment or decrement the respective X-Y value. From step 3 we have our volatile float x,y so in the threads we have to implement the change and set the new value (assuming all global flags are satisfied):
+Two servos controlled by the Bluetooth touchpad will manipulate the direction the Lidar sensor is pointed. Therefore, we will need four movement threads (one for each direction) that increment or decrement the respective X-Y value. From step 3 we have our volatile float x,y so in the threads we have to implement the change and set the new value (assuming all global flags are satisfied). The step size can be changed to improve the fluidity of the movement; if the step size is too large and corresponding wait is not long enough wires could be yanked out of position!
 
     void move_right(void const*args)
     {
