@@ -811,4 +811,27 @@ Extended Cut: https://www.youtube.com/watch?v=pCe3_N6heQo&ab_channel=JohnBowzard
 
 # Photo Gallery
 
+![](https://i.imgur.com/LuhnpuR.jpg)
+
+![](https://i.imgur.com/OO2Wlj9.jpg)
+
+![](https://i.imgur.com/qeuObJE.jpg)
+
+![](https://i.imgur.com/EncCdU8.jpg)
+
+For mechanical mounting purposes, the vertical control servo was installed on top spinning a pulley connected to fishing line which anchored to the plane that  the laser/lidar assembly was attached. The central system was glued to the rotating axis and the bottom plate stuck onto horizontally spinning servo within the black box. The breadboards are mounted on the outside of the box to allow for portability and compact size.
+
+# Future Work
+
+  1. Connect the Pi with the Mbed in order to link an external webcam for utilizing OpenCV to track the motion of foreign object.
+  2. Implementing a mechanism to remotely control the ON/OFF switch of the laser pointer.
+  3. Utilize 3D printed components to improve turret's durability and stability.
+  4. Invest in higher quality Lidar to increase reading accuracy at longer distances.
+  5. Improve reliability of overall system (audio trigger, LCD updating)
+
+
+## THANK YOU!! 
+ 
+
+
 ***
