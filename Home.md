@@ -396,7 +396,9 @@ Within main underneath the thread spawn and initial LCD drawing, the lidar senso
         }
     }
 
-### Step: Now combine everything to yield a complete RTOS multi-threaded Lase Lidar Turret!
+### Step 9:
+
+Now combine everything to yield a complete RTOS multi-threaded Lase Lidar Turret!
 
 
     #include "mbed.h"
@@ -710,6 +712,19 @@ Within main underneath the thread spawn and initial LCD drawing, the lidar senso
 
 # Controls
 
+We have mentioned the Bluetooth control system a bunch, but in case you are not familiar, download the Bluefruit Connect app and ensure the Bluetooth module is powered and wired correctly. Upon entry you will see this page:
+
+![](https://i.imgur.com/L580Ufv.jpg)
+
+Choose your chip and you'll be guided to this page:
+
+![](https://i.imgur.com/7EGovx5.jpg)
+
+Click Controller->Control Pad and voila:
+
+![](https://i.imgur.com/IjlZvDl.jpg)
+
+The arrows control the direction the laser is pointed assuming you are looking the same direction that the laser is.
 
 # Video 
 
