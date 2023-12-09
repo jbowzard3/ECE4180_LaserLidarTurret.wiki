@@ -12,7 +12,7 @@ ECE 4180 Fall 2023
   * [Libraries](#libraries)
   * [Code walkthrough](#code-walkthrough)
   * [Controls](#controls)
-  * [Video](#Video)
+  * [Videos](#Videos)
   * [Photo Gallery](#photo-gallery)
   * [Future Work](#future-work)
 
