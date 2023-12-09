@@ -56,6 +56,8 @@ Will be used to display desired graphic:
 
 ![](https://i.imgur.com/kKwHjHE.png)
 
+Make sure to connect the 5V pin to the Mbed's VU and not an external 5V power source!
+
 
 ### RGB LED
 
@@ -120,6 +122,9 @@ Responsible for Bluetooth connection and app data transfer.
 
 # Schematic
 
+![](https://i.imgur.com/pzon5U3.png)
+
+The above schematic summarizes all pin connections to I/O and serial devices aforementioned. Each servo is driven by its own motor and the Mbed acts as the centralized controller.
 
 # Libraries
   * [Mbed](http://mbed.org/users/mbed_official/code/mbed/builds/031413cf7a89)
@@ -820,7 +825,7 @@ Extended Cut: https://www.youtube.com/watch?v=pCe3_N6heQo&ab_channel=JohnBowzard
 
 ![](https://i.imgur.com/EncCdU8.jpg)
 
-For mechanical mounting purposes, the vertical control servo was installed on top spinning a pulley connected to fishing line which anchored to the plane that  the laser/lidar assembly was attached. The central system was glued to the rotating axis and the bottom plate stuck onto horizontally spinning servo within the black box. The breadboards are mounted on the outside of the box to allow for portability and compact size.
+For mechanical mounting purposes, the vertical control servo was installed on top spinning a pulley connected to fishing line which anchored to the plane that the laser/lidar assembly was attached to. The central system was glued to the rotating axis and the bottom plate was stuck onto the horizontally spinning servo within the black box. The breadboards are mounted on the outside of the box to allow for portability and compact size.
 
 # Future Work
 
